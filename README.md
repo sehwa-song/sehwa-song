@@ -2,7 +2,7 @@
   <img src="./assets/neighborhood.svg" width="100%" alt="Sehwa Song — A little neighborhood of ideas. An illustrated street at dusk." />
   <p><strong>Sehwa Song · 송세화</strong> &nbsp; / &nbsp; Full Stack Developer</p>
   <p>Jeonbuk National University · Computer Science &amp; Artificial Intelligence</p>
-  <p><a href="https://sehwa-song.github.io/song-sehwa-portfolio/">Portfolio ↗</a> &nbsp; · &nbsp; <a href="https://github.com/sehwa-song?tab=repositories">All repositories ↗</a></p>
+  <p><a href="https://github.com/sehwa-song?tab=repositories">All repositories ↗</a></p>
 </div>
 
 ---
@@ -226,7 +226,6 @@
 <div align="center">
   <a href="mailto:sehwasong27@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/%EC%84%B8%ED%99%94-%EC%86%A1-48757643b/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
-  <a href="https://sehwa-song.github.io/song-sehwa-portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-51483F?style=for-the-badge" /></a>
 </div>
 
 ---
