@@ -233,11 +233,7 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <p><strong>🔥 My GitHub Activity</strong></p>
-  <img width="95%" src="./assets/repository-stats.svg" alt="Verified public project activity: 28 repositories, 197 authored default-branch commits, 15 public pull requests, 1 public issue, 0 stars. Python accounts for 42.46% of audited code." />
-  <br /><br />
-  <p><strong>💻 Most Used Languages</strong></p>
-  <img width="95%" src="./assets/language-breakdown.svg" alt="Language usage across 31 project repositories: Python 42.46%, TypeScript 25.87%, JavaScript 10.05%, CSS 7.49%, HTML 6.99%, Vue 2.99%, Java 2.33%, SQL 1.10%, and other languages." />
+  <img width="48%" align="top" src="./assets/language-breakdown.svg" alt="Language usage across 31 project repositories: Python 42.46%, TypeScript 25.87%, JavaScript 10.05%, CSS 7.49%, HTML 6.99%, Vue 2.99%, Java 2.33%, SQL 1.10%, and other languages." /> <img width="48%" align="top" src="./assets/repository-stats.svg" alt="Verified public project activity: 28 repositories, 197 authored default-branch commits, 15 public pull requests, 1 public issue, 0 stars. Python accounts for 42.46% of audited code." />
   <p><sub>📅 Snapshot: 2026-12-06 · Activity: public projects only. Language shares: aggregate file-extension byte counts across audited public and private project repositories, including team code and selected development branches. Common bundled libraries, documentation and generated outputs excluded by path filters. Not a measure of individual proficiency. The circular indicator shows code share, not a global GitHub rank. Snapshot values require refresh.</sub></p>
 </div>
 
