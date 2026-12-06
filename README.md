@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/neighborhood.svg" width="100%" alt="Sehwa Song — A little neighborhood of ideas. An illustrated street at dusk." />
+  <img src="./assets/neighborhood-walk.svg" width="100%" alt="Sehwa Song — A little neighborhood of ideas. An illustrated street at dusk with walking pedestrians." />
   <p><strong>Sehwa Song · 송세화</strong> &nbsp; / &nbsp; Full Stack Developer</p>
   <p>Jeonbuk National University · Computer Science &amp; Artificial Intelligence</p>
   <p><a href="https://github.com/sehwa-song?tab=repositories">All repositories ↗</a></p>
@@ -234,15 +234,11 @@
 
 <div align="center">
   <p><strong>🔥 My GitHub Activity</strong></p>
-  <a href="https://github.com/sehwa-song">
-    <img width="95%" alt="Sehwa Song's GitHub Stats — stars, all-time commits, pull requests, issues and rank percentile" src="https://github-readme-stats.vercel.app/api?username=sehwa-song&amp;show_icons=true&amp;include_all_commits=true&amp;rank_icon=percentile&amp;theme=gruvbox&amp;ring_color=D79921&amp;border_color=665C54&amp;border_radius=12&amp;custom_title=Sehwa%20Song%27s%20GitHub%20Stats" />
-  </a>
+  <img width="95%" src="./assets/repository-stats.svg" alt="Verified public project activity: 28 repositories, 197 authored default-branch commits, 15 public pull requests, 1 public issue, 0 stars. Python accounts for 42.46% of audited code." />
   <br /><br />
   <p><strong>💻 Most Used Languages</strong></p>
-  <a href="https://github.com/sehwa-song?tab=repositories">
-    <img width="95%" alt="Language usage percentages across public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sehwa-song&amp;layout=compact&amp;langs_count=10&amp;theme=gruvbox&amp;border_color=665C54&amp;border_radius=12&amp;card_width=467" />
-  </a>
-  <p><sub>Public repository statistics · Language percentages reflect code size, not skill proficiency.</sub></p>
+  <img width="95%" src="./assets/language-breakdown.svg" alt="Language usage across 31 project repositories: Python 42.46%, TypeScript 25.87%, JavaScript 10.05%, CSS 7.49%, HTML 6.99%, Vue 2.99%, Java 2.33%, SQL 1.10%, and other languages." />
+  <p><sub>📅 Snapshot: 2026-12-06 · Activity: public projects only. Language shares: aggregate file-extension byte counts across audited public and private project repositories, including team code and selected development branches. Common bundled libraries, documentation and generated outputs excluded by path filters. Not a measure of individual proficiency. The circular indicator shows code share, not a global GitHub rank. Snapshot values require refresh.</sub></p>
 </div>
 
 ---
