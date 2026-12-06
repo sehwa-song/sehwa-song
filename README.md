@@ -219,20 +219,6 @@
 산학협력 캡스톤 · 다중 AI 에이전트 협업형 소프트웨어 개발 서비스  
 `React` · `FastAPI` · `SQLite` · `JWT` · `A2A` · `MCP`
 
-### 📝 [Task Management REST API ↗](https://github.com/sehwa-song/first_project)
-할 일 관리 REST API 서버 · API 설계, 예외 처리 및 요청 로깅 실습  
-`Java` · `Spring Boot` · `Maven` · `REST API`
-
-### 🍿 [Movie Lab ↗](https://github.com/sehwa-song/movie-lab-actions)
-영화 정보 웹서비스 · 빌드 및 자동 배포 실습  
-`Vue.js` · `Vite` · `GitHub Actions` · `GitHub Pages`
-
-### 🐳 [Docker Lab ↗](https://github.com/sehwa-song/web-service-week13-docker)
-컨테이너 이미지 빌드, 실행 및 배포 환경 실습  
-`Docker` · `Nginx`
-
-<p><a href="https://github.com/sehwa-song?tab=repositories">📚 Explore all repositories ↗</a></p>
-
 ---
 
 ## 💌 Social
