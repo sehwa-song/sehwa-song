@@ -7,40 +7,62 @@
 
 ---
 
-### 01 / Selected work
+## 🚀 Selected Work
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h2><a href="https://github.com/sehwa-song/trippups-platform">TripPups ↗</a></h2>
-<p><em>Find a place worth exploring.</em></p>
-<p>외국인 여행자를 위한 여행지 탐색 플랫폼. 스와이프로 여행지를 발견하고, 축제 지도를 탐색하며, 마음에 드는 장소를 계정에 저장합니다.</p>
-<p><code>React</code> <code>TypeScript</code> <code>FastAPI</code> <code>Firebase</code></p>
-<p><sub>TRAVEL DISCOVERY / STARTUP PROJECT</sub></p>
-</td>
-<td width="50%" valign="top">
-<h2><a href="https://github.com/sehwa-song/cutline">Cutline ↗</a></h2>
-<p><em>A new way to edit with AI.</em></p>
-<p>사람과 AI 에이전트가 함께 사용하는 영상 편집 IDE. 자연어 편집 요청, 멀티트랙 타임라인, 편집 이력, 원본 기반 MP4 출력을 연결합니다.</p>
-<p><code>TypeScript</code> <code>Node.js</code> <code>VSCodium</code> <code>FFmpeg</code></p>
-<p><sub>AI-NATIVE VIDEO EDITING / STARTUP PROJECT</sub></p>
-</td>
-</tr>
-</table>
+### 🧭 [TripPups ↗](https://github.com/sehwa-song/trippups-platform)
 
-### 02 / Recognition
+*Find a place worth exploring.*
 
-| Year | Recognition |
-| :--- | :--- |
-| 2026 | **우수상 · 2026 연세 캠퍼스타운 AI 스타트업 해커톤** |
-| 2026 | 모두의 창업 · 2차 진출 (TripPups) |
+외국인 여행자를 위한 여행지 탐색 플랫폼. 스와이프로 여행지를 발견하고, 축제 지도를 탐색하며, 마음에 드는 장소를 계정에 저장합니다.
 
-### 03 / Tech Stack
+<p>
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" />
+  <img alt="Firebase" src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&amp;logo=firebase&amp;logoColor=black" />
+</p>
+
+<sub>🌿 TRAVEL DISCOVERY · STARTUP PROJECT</sub>
+
+### 🎬 [Cutline ↗](https://github.com/sehwa-song/cutline)
+
+*A new way to edit with AI.*
+
+사람과 AI 에이전트가 함께 사용하는 영상 편집 IDE. 자연어 편집 요청, 멀티트랙 타임라인, 편집 이력, 원본 기반 MP4 출력을 연결합니다.
+
+<p>
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" />
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" />
+  <img alt="VSCodium" src="https://img.shields.io/badge/VSCodium-2F80ED?style=flat-square&amp;logo=vscodium&amp;logoColor=white" />
+  <img alt="FFmpeg" src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&amp;logo=ffmpeg&amp;logoColor=white" />
+</p>
+
+<sub>🎞️ AI-NATIVE VIDEO EDITING · STARTUP PROJECT</sub>
+
+---
+
+## 🏆 Awards & Achievements
+
+### 🏅 2026 연세 캠퍼스타운 AI 스타트업 해커톤
+
+**우수상 · Excellence Award**
+
+<sub>📅 2026 · Yonsei Campus Town AI Startup Hackathon</sub>
+
+### 🌱 모두의 창업
+
+**2차 진출 · TripPups**
+
+<sub>📅 2026 · Startup Program</sub>
+
+---
+
+## 🛠️ Tech Stack
 
 <div align="center">
   <p><em>Languages, frameworks, libraries and tools found in my project and coursework repositories.</em></p>
   <p><sub>Includes team projects, coursework, prototypes and configured dependencies; not a claim of proficiency or sole authorship.</sub></p>
-  <p><strong>Languages &amp; Scripting</strong><br />
+  <p><strong>💻 Languages &amp; Scripting</strong><br />
     <img alt="C" src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&amp;logo=c&amp;logoColor=black" />
     <img alt="C#" src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" />
     <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" />
@@ -53,7 +75,7 @@
     <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge" />
     <img alt="Google Apps Script" src="https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=for-the-badge&amp;logo=googleappsscript&amp;logoColor=white" />
   </p>
-  <p><strong>Frontend &amp; Web</strong><br />
+  <p><strong>🎨 Frontend &amp; Web</strong><br />
     <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" />
     <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css&amp;logoColor=white" />
     <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" />
@@ -64,7 +86,7 @@
     <img alt="Hugo" src="https://img.shields.io/badge/Hugo-FF4088?style=for-the-badge&amp;logo=hugo&amp;logoColor=white" />
     <img alt="React Router" src="https://img.shields.io/badge/React%20Router-CA4245?style=for-the-badge&amp;logo=reactrouter&amp;logoColor=white" />
   </p>
-  <p><strong>Backend &amp; APIs</strong><br />
+  <p><strong>⚙️ Backend &amp; APIs</strong><br />
     <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" />
     <img alt="Express.js" src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&amp;logo=express&amp;logoColor=white" />
     <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" />
@@ -77,7 +99,7 @@
     <img alt="Pydantic" src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&amp;logo=pydantic&amp;logoColor=white" />
     <img alt="SQLAlchemy" src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&amp;logo=sqlalchemy&amp;logoColor=white" />
   </p>
-  <p><strong>Mobile &amp; Desktop</strong><br />
+  <p><strong>📱 Mobile &amp; Desktop</strong><br />
     <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&amp;logo=android&amp;logoColor=black" />
     <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&amp;logo=jetpackcompose&amp;logoColor=white" />
     <img alt="Material 3" src="https://img.shields.io/badge/Material%203-6750A4?style=for-the-badge&amp;logo=materialdesign&amp;logoColor=white" />
@@ -89,7 +111,7 @@
     <img alt="VS Code Extension API" src="https://img.shields.io/badge/VS%20Code%20Extension%20API-007ACC?style=for-the-badge" />
     <img alt=".NET Framework" src="https://img.shields.io/badge/.NET%20Framework-512BD4?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" />
   </p>
-  <p><strong>Database, Storage &amp; Authentication</strong><br />
+  <p><strong>🗄️ Database, Storage &amp; Authentication</strong><br />
     <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" />
     <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" />
     <img alt="Firebase" src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&amp;logo=firebase&amp;logoColor=black" />
@@ -101,7 +123,7 @@
     <img alt="JWT" src="https://img.shields.io/badge/JWT-191919?style=for-the-badge&amp;logo=jsonwebtokens&amp;logoColor=white" />
     <img alt="Argon2" src="https://img.shields.io/badge/Argon2-475569?style=for-the-badge" />
   </p>
-  <p><strong>AI, Data &amp; Media</strong><br />
+  <p><strong>🤖 AI, Data &amp; Media</strong><br />
     <img alt="A2A" src="https://img.shields.io/badge/A2A-475569?style=for-the-badge" />
     <img alt="MCP" src="https://img.shields.io/badge/MCP-333333?style=for-the-badge" />
     <img alt="OpenAI API" src="https://img.shields.io/badge/OpenAI%20API-222222?style=for-the-badge&amp;logo=openai&amp;logoColor=white" />
@@ -118,14 +140,14 @@
     <img alt="ONNX Runtime" src="https://img.shields.io/badge/ONNX%20Runtime-005CED?style=for-the-badge&amp;logo=onnx&amp;logoColor=white" />
     <img alt="CUDA" src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&amp;logo=nvidia&amp;logoColor=white" />
   </p>
-  <p><strong>Maps &amp; External APIs</strong><br />
+  <p><strong>🗺️ Maps &amp; External APIs</strong><br />
     <img alt="Google Maps API" src="https://img.shields.io/badge/Google%20Maps%20API-4285F4?style=for-the-badge&amp;logo=googlemaps&amp;logoColor=white" />
     <img alt="Leaflet" src="https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&amp;logo=leaflet&amp;logoColor=white" />
     <img alt="OpenStreetMap" src="https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=for-the-badge&amp;logo=openstreetmap&amp;logoColor=white" />
     <img alt="TourAPI" src="https://img.shields.io/badge/TourAPI-475569?style=for-the-badge" />
     <img alt="Discord API" src="https://img.shields.io/badge/Discord%20API-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" />
   </p>
-  <p><strong>Infrastructure &amp; Deployment</strong><br />
+  <p><strong>☁️ Infrastructure &amp; Deployment</strong><br />
     <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" />
     <img alt="Nginx" src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&amp;logo=nginx&amp;logoColor=white" />
     <img alt="Cloudflare Workers" src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=for-the-badge&amp;logo=cloudflare&amp;logoColor=white" />
@@ -138,7 +160,7 @@
     <img alt="Windows" src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge" />
     <img alt="macOS" src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&amp;logo=apple&amp;logoColor=white" />
   </p>
-  <p><strong>Build, Testing &amp; Developer Tools</strong><br />
+  <p><strong>🧰 Build, Testing &amp; Developer Tools</strong><br />
     <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" />
     <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
     <img alt="npm" src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&amp;logo=npm&amp;logoColor=white" />
@@ -161,9 +183,9 @@
 </div>
 
 <details>
-<summary>Additional libraries, development utilities &amp; file formats</summary>
+<summary>📦 Additional Libraries, Development Utilities &amp; File Formats</summary>
 <div align="center">
-  <p><strong>Other Libraries &amp; Formats</strong><br />
+  <p><strong>📦 Other Libraries &amp; Formats</strong><br />
     <img alt="React Leaflet" src="https://img.shields.io/badge/React%20Leaflet-199900?style=for-the-badge&amp;logo=leaflet&amp;logoColor=white" />
     <img alt="Lucide" src="https://img.shields.io/badge/Lucide-F56565?style=for-the-badge&amp;logo=lucide&amp;logoColor=white" />
     <img alt="pdf-lib" src="https://img.shields.io/badge/pdf--lib-475569?style=for-the-badge" />
@@ -189,25 +211,41 @@
 </div>
 </details>
 
-### 04 / Project archive
+---
 
-| Project | Focus |
-| :--- | :--- |
-| [AIO — A2A Agent Company ↗](https://github.com/sehwa-song/A2A-agent-company) | 산학협력 캡스톤 · 웹 애플리케이션, 인증, 전자문서 API |
-| [Task Management REST API ↗](https://github.com/sehwa-song/first_project) | Java · Spring Boot · REST API |
-| [Movie Lab ↗](https://github.com/sehwa-song/movie-lab-actions) | Vue.js · Vite · CI/CD |
-| [Docker Lab ↗](https://github.com/sehwa-song/web-service-week13-docker) | Docker · Nginx · Container deployment |
+## 📂 Project Archive
 
-### 05 / Social
+### 🤖 [AIO — A2A Agent Company ↗](https://github.com/sehwa-song/A2A-agent-company)
+산학협력 캡스톤 · 다중 AI 에이전트 협업형 소프트웨어 개발 서비스  
+`React` · `FastAPI` · `SQLite` · `JWT` · `A2A` · `MCP`
+
+### 📝 [Task Management REST API ↗](https://github.com/sehwa-song/first_project)
+할 일 관리 REST API 서버 · API 설계, 예외 처리 및 요청 로깅 실습  
+`Java` · `Spring Boot` · `Maven` · `REST API`
+
+### 🍿 [Movie Lab ↗](https://github.com/sehwa-song/movie-lab-actions)
+영화 정보 웹서비스 · 빌드 및 자동 배포 실습  
+`Vue.js` · `Vite` · `GitHub Actions` · `GitHub Pages`
+
+### 🐳 [Docker Lab ↗](https://github.com/sehwa-song/web-service-week13-docker)
+컨테이너 이미지 빌드, 실행 및 배포 환경 실습  
+`Docker` · `Nginx`
+
+<p><a href="https://github.com/sehwa-song?tab=repositories">📚 Explore all repositories ↗</a></p>
+
+---
+
+## 💌 Social
 
 <div align="center">
   <a href="mailto:sehwasong27@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
-  <!-- Replace this unlinked LinkedIn badge with your personal profile URL once confirmed. -->
-  <img alt="LinkedIn — profile link pending" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" />
+  <a href="https://www.linkedin.com/in/%EC%84%B8%ED%99%94-%EC%86%A1-48757643b/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
   <a href="https://sehwa-song.github.io/song-sehwa-portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-51483F?style=for-the-badge" /></a>
 </div>
 
-### 06 / GitHub Stats
+---
+
+## 📊 GitHub Stats
 
 <div align="center">
   <a href="https://github.com/sehwa-song?tab=repositories"><img width="95%" alt="Sehwa Song's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=sehwa-song&amp;show_icons=true&amp;theme=transparent&amp;hide_border=false&amp;title_color=B58161&amp;icon_color=B58161" /></a>
@@ -218,5 +256,5 @@
 ---
 
 <div align="center">
-  <sub>BUILD · LEARN · REPEAT &nbsp; / &nbsp; SEHWA SONG</sub>
+  <sub>🌷 BUILD · LEARN · REPEAT &nbsp; / &nbsp; SEHWA SONG</sub>
 </div>
