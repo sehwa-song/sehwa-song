@@ -234,9 +234,16 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <a href="https://github.com/sehwa-song?tab=repositories"><img width="95%" alt="Sehwa Song's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=sehwa-song&amp;show_icons=true&amp;theme=transparent&amp;hide_border=false&amp;title_color=B58161&amp;icon_color=B58161" /></a>
-  <br />
-  <a href="https://github.com/sehwa-song?tab=repositories"><img width="75%" alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sehwa-song&amp;layout=compact&amp;langs_count=8&amp;theme=transparent&amp;hide_border=false&amp;title_color=B58161" /></a>
+  <p><strong>🔥 My GitHub Activity</strong></p>
+  <a href="https://github.com/sehwa-song">
+    <img width="95%" alt="Sehwa Song's GitHub Stats — stars, all-time commits, pull requests, issues and rank percentile" src="https://github-readme-stats.vercel.app/api?username=sehwa-song&amp;show_icons=true&amp;include_all_commits=true&amp;rank_icon=percentile&amp;theme=gruvbox&amp;ring_color=D79921&amp;border_color=665C54&amp;border_radius=12&amp;custom_title=Sehwa%20Song%27s%20GitHub%20Stats" />
+  </a>
+  <br /><br />
+  <p><strong>💻 Most Used Languages</strong></p>
+  <a href="https://github.com/sehwa-song?tab=repositories">
+    <img width="95%" alt="Language usage percentages across public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sehwa-song&amp;layout=compact&amp;langs_count=10&amp;theme=gruvbox&amp;border_color=665C54&amp;border_radius=12&amp;card_width=467" />
+  </a>
+  <p><sub>Public repository statistics · Language percentages reflect code size, not skill proficiency.</sub></p>
 </div>
 
 ---
