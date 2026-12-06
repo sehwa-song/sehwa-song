@@ -1,26 +1,62 @@
 <div align="center">
-<h1>송세화 · Sehwa Song</h1>
-<p><strong>Full Stack Developer</strong></p>
-<p>여행지 카드를 넘기면 내 목록에 저장되고, 영상 클립을 자르면 편집 기록에 남습니다.<br>이런 화면 뒤에서 데이터가 어떻게 흐르고 저장되는지까지 함께 설계합니다.</p>
+  <img src="./assets/neighborhood.svg" width="100%" alt="Sehwa Song — A little neighborhood of ideas. TripPups travel agency, Cutline video editing studio and AIO software office." />
+  <p><strong>Sehwa Song · 송세화</strong> &nbsp; / &nbsp; Full Stack Developer</p>
+  <p>Jeonbuk National University · Computer Science &amp; Artificial Intelligence</p>
+  <p><a href="https://sehwa-song.github.io/song-sehwa-portfolio/">Portfolio ↗</a> &nbsp; · &nbsp; <a href="https://github.com/sehwa-song?tab=repositories">All repositories ↗</a></p>
 </div>
 
-## 지금 만들고 있는 프로젝트
+---
+
+### 01 / Selected work
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h2>🧭 <a href="https://github.com/sehwa-song/trippups-platform">TripPups ↗</a></h2>
-<p><strong>한국을 여행하는 외국인을 위한 여행지 탐색 서비스</strong></p>
-<p>여행지 카드를 넘기며 마음에 드는 장소를 모으고, 지도에서 지역 축제를 찾을 수 있습니다.</p>
-<p><strong>화면에서 저장까지</strong><br>React에서 여행지 카드를 요청하면 FastAPI가 TourAPI의 여섯 카테고리를 번갈아 제공합니다. 로그인한 여행자의 선택은 Firestore에 저장해 다시 열어볼 수 있습니다.</p>
+<h2><a href="https://github.com/sehwa-song/trippups-platform">TripPups ↗</a></h2>
+<p><em>Find a place worth exploring.</em></p>
+<p>외국인 여행자를 위한 여행지 탐색 플랫폼. 스와이프로 여행지를 발견하고, 축제 지도를 탐색하며, 마음에 드는 장소를 계정에 저장합니다.</p>
 <p><code>React</code> <code>TypeScript</code> <code>FastAPI</code> <code>Firebase</code></p>
+<p><sub>TRAVEL DISCOVERY / STARTUP PROJECT</sub></p>
 </td>
 <td width="50%" valign="top">
-<h2>🎬 <a href="https://github.com/sehwa-song/cutline">Cutline ↗</a></h2>
-<p><strong>사람과 AI 에이전트가 함께 쓰는 영상 편집 IDE</strong></p>
-<p>채팅으로 하이라이트 편집을 요청하고, 같은 타임라인에서 영상·오디오·자막을 직접 다듬을 수 있습니다.</p>
-<p><strong>편집에서 출력까지</strong><br>직접 자른 클립과 에이전트가 수정한 클립에는 같은 검증 규칙을 적용합니다. 편집 기록은 로컬에 저장하고, 미리보기에는 가벼운 프록시 영상을, 최종 MP4에는 원본을 사용합니다.</p>
-<p><code>VSCodium</code> <code>Node.js</code> <code>FFmpeg</code> <code>Web Audio</code></p>
+<h2><a href="https://github.com/sehwa-song/cutline">Cutline ↗</a></h2>
+<p><em>A new way to edit with AI.</em></p>
+<p>사람과 AI 에이전트가 함께 사용하는 영상 편집 IDE. 자연어 편집 요청, 멀티트랙 타임라인, 편집 이력, 원본 기반 MP4 출력을 연결합니다.</p>
+<p><code>TypeScript</code> <code>Node.js</code> <code>VSCodium</code> <code>FFmpeg</code></p>
+<p><sub>AI-NATIVE VIDEO EDITING / STARTUP PROJECT</sub></p>
 </td>
 </tr>
 </table>
+
+### 02 / Recognition
+
+| Year | Recognition |
+| :--- | :--- |
+| 2026 | **우수상 · 2026 연세 캠퍼스타운 AI 스타트업 해커톤** |
+| 2026 | 모두의 창업 · 2차 진출 (TripPups) |
+
+### 03 / Technical toolkit
+
+| Area | Tools &amp; technologies |
+| :--- | :--- |
+| Languages | `TypeScript` · `JavaScript` · `Python` · `Java` |
+| Frontend | `React` · `Vue.js` · `Vite` · `HTML` · `CSS` |
+| Backend | `FastAPI` · `Spring Boot` · `Node.js` · `REST API` |
+| Data &amp; Auth | `Firebase` · `Firestore` · `SQLite` · `JWT` |
+| AI &amp; Media | `A2A` · `MCP` · `Codex` · `Claude Code` · `FFmpeg` |
+| DevOps &amp; Tools | `Docker` · `Nginx` · `Git` · `GitHub Actions` · `Postman` |
+
+### 04 / Project archive
+
+| Project | Focus |
+| :--- | :--- |
+| [AIO — A2A Agent Company ↗](https://github.com/sehwa-song/A2A-agent-company) | 산학협력 캡스톤 · 웹 애플리케이션, 인증, 전자문서 API |
+| [Task Management REST API ↗](https://github.com/sehwa-song/first_project) | Java · Spring Boot · REST API |
+| [Movie Lab ↗](https://github.com/sehwa-song/movie-lab-actions) | Vue.js · Vite · CI/CD |
+| [Docker Lab ↗](https://github.com/sehwa-song/web-service-week13-docker) | Docker · Nginx · Container deployment |
+
+---
+
+<div align="center">
+  <sub>BUILD · LEARN · REPEAT &nbsp; / &nbsp; SEHWA SONG</sub>
+</div>
